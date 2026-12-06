@@ -1,1 +1,1 @@
-# Ajifola API - Production Version
+# Ajifola API
