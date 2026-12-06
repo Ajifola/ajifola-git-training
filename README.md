@@ -231,3 +231,5 @@ A practical Git learning resource.
 **Learn. Practise. Understand. Master Git.**
 
 This project is maintained by Ajifola and welcomes Git learners.
+
+Git is an essential skill for software developers.
