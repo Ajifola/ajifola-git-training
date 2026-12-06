@@ -1,2 +1,1 @@
-# Ajifola Git Training
-Learning Git with Ajifola
+# Ajifola API - Development Version
