@@ -1,5 +1,4 @@
-
-# Python cache files
+# Python cache
 __pycache__/
 *.py[cod]
 
