@@ -5,7 +5,7 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify({
-        "message": "Welcome to Ajifola — Automatically Deployed!",
+        "message": "Welcome to Ajifola — Built with CI/CD!",
         "description": "My first deployed Python application",
         "version": "1.0.0"
     })
