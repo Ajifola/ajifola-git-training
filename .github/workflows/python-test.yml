@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   test:
-    name: Run Python Tests
+    name: Ajifola Test Suite
     runs-on: ubuntu-latest
 
     steps:
