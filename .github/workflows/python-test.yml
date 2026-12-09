@@ -1,3 +1,4 @@
+
 name: Ajifola Python CI/CD
 
 on:
@@ -7,12 +8,16 @@ on:
     branches: [main]
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
 jobs:
   test:
-    name: Run Python Tests
+    name: Ajifola Test Suite
     runs-on: ubuntu-latest
 
     steps:
@@ -33,6 +38,7 @@ jobs:
   deploy:
     name: Deploy to Render
     runs-on: ubuntu-latest
+    environment: production
     needs: test
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
 
